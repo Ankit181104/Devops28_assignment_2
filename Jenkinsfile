@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "sasivakulrithwik/devops-assignment-2"
+        DOCKER_IMAGE = "ankitabishai/devops-assignment-2"
         K8S_NAMESPACE = "default"
         DOCKER_TAG = "${env.BUILD_NUMBER}"
     }
